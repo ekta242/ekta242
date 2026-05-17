@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Ekta 👋
 
-<!--
-**ekta242/ekta242** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student at Mar Baselios Institute of Technology and Science, Kerala.
+I build AI-powered apps and learn by making real things.
 
-Here are some ideas to get you started:
+## What I'm working on
+- 🌌 AI career guidance tools
+- 🧠 Learning Machine Learning and PyTorch
+- 💡 Exploring on-device and API-based AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech
+Python • JavaScript • TypeScript • React • HTML/CSS • Gemini API • Git
+
+## Projects
+- **Astrograph** — AI career constellation mapper
+- **The Kindness Project** — Built for Google Chrome Built-in AI Challenge 2025
+- **Weather App** — API integration and frontend practice
+
+## Currently learning
+Machine Learning fundamentals • Hugging Face • Sentiment Analysis
